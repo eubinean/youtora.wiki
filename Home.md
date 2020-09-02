@@ -1,5 +1,7 @@
 Welcome to the youtora wiki!
+
 ## channels
+```
 channel_url,alias
 https://www.youtube.com/c/lexfridman,lex
 https://www.youtube.com/channel/UCYO_jab_esuFRV4b17AJtAw,3blue1brown
@@ -22,7 +24,7 @@ https://www.youtube.com/channel/UCm5mt-A4w61lknZ9lCsZtBw,steveBrunton
 https://www.youtube.com/user/MicrosoftResearch/featured,microsoftResearch
 https://www.youtube.com/channel/UCML9R2ol-l0Ab9OXoNnr7Lw,SungKim
 https://www.youtube.com/channel/UCSzae1ITUdw9DCdELMduaQw,digital_learning_imperial
-
+```
 
 ## youtube_dl options
 credit:
